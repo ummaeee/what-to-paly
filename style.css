@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: 900;
+    font-style: normal;
+    padding-bottom: 5px;
+    
+    margin:0;
+    padding-top: 40px;
+    padding-left: 60px;
+}
+h2 {
+    font-size: 25px;
+    font-weight: 700;
+    font-style: normal;
+    padding-top: 5px;
+    
+    margin: 0;
+    padding-bottom: 30px;
+    padding-left: 60px;
+}
+
+
+.explain {
+    font-size: 17px;
+    font-weight: 450;
+    font-style: normal;
+    text-align: left;
+    margin-left: 55px;
+    padding-right: 50px;
+    line-height: 30.6px;
+    overflow-y: auto;
+    min-height: 0;
+    padding-bottom: 70px;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+}
+.menu{
+    border-right: 1px solid gray;
+   
+}
+
+.menu a {
+    font-size: 20px;
+    font-weight: 600;
+    font-style: normal;
+    
+    display: block;
+    padding: 40px 0px 40px 60px;
+    
+    border-bottom: 1px solid gray;
+    transition: background-color 0.4s ease;
+}
+
+.menu a:hover {
+    background-color: #7bf37b;
+}
+
+.active {
+    background-color: #a4ffa4;
+}
+
+#welcome{
+    display: grid;
+    grid-template-columns: 560px 1fr;
+    flex: 1;
+    min-height: 0;
+}
+
+#titleandimg {
+    display:grid;
+    grid-template-columns: 560px 1fr;
+    margin-top: 0px;
+    border-bottom: 1px solid gray;
+    flex-shrink: 0;
+}
+
+#title {
+    border-right: 1px solid gray;
+    transition: background-color 0.4s ease;
+}
+
+#title:hover {
+    background-color: #ffdddc;
+}
+
+
+.ruletitle{
+    font-size: 20px;
+    font-weight: 600;
+    font-style: normal;
+    margin: 40px 0px 10px 0px;
+    color: #009b46;
+}
+
+#hello {
+    margin-top: 33px;
+}
+
+img {
+    width: 100%;
+    height: 188px;
+    object-fit: cover;     
+    object-position: center; 
+    display: block;
+}
+
+#eq1{
+    display: inline;
+    font-size: 17px;
+    font-weight: 600;
+    margin-right: 10px;
+    
+}
+
+#eq2 {
+    display: inline;
+    color: #494949	;
+    font-weight: 400;
+}
+
+#rule{
+    
+    font-size: 17px;
+    font-weight: 600;
+    margin-right: 10px;
+    margin-top: 10px;
+    
+}
